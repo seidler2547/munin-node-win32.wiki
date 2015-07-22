@@ -178,8 +178,6 @@ See notes for other VMware plugin.
     GraphDraw=LINE2
 
 ## TCP connections
-Note: `CounterType=DERIVE` doesn't seem to work yet.
-
     [PerfCounterPlugin_tcpv4]
     Object=TCPv4
     Counter=*
